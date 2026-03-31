@@ -1,0 +1,261 @@
+﻿<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bokslutskursen | Företagsekonomi 1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700&display=swap');
+        body { font-family: 'Lexend', sans-serif; scroll-behavior: smooth; }
+        .student-gradient { background: linear-gradient(135deg, #0f172a 0%, #334155 100%); }
+        .step-card { transition: transform 0.2s ease; border-left: 4px solid transparent; }
+        .step-card:hover { transform: translateX(10px); border-left-color: #3b82f6; }
+        .completed-text { text-decoration: line-through; color: #94a3b8; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+
+    <!-- Nav -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="bg-blue-600 text-white p-2 rounded-lg">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <span class="text-xl font-bold tracking-tight">Ekonomi<span class="text-blue-600">Ettan</span></span>
+                </div>
+                <div class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#intro" class="hover:text-blue-600">Varför bokslut?</a>
+                    <a href="#processen" class="hover:text-blue-600">Steg-för-steg</a>
+                    <a href="#rapporter" class="hover:text-blue-600">Resultat & Balans</a>
+                    <a href="#ovning" class="bg-blue-600 text-white px-4 py-2 rounded-full hover:bg-blue-700">Checklista</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero -->
+    <header id="intro" class="student-gradient text-white py-16 px-6">
+        <div class="max-w-4xl mx-auto">
+            <span class="bg-blue-500/20 text-blue-300 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Gymnasienivå: Åk 1</span>
+            <h1 class="text-4xl md:text-5xl font-bold mt-4 mb-6 leading-tight">Bokslutet: Från verifikation till färdig rapport</h1>
+            <p class="text-lg text-slate-300 mb-8 leading-relaxed">
+                I kursen Företagsekonomi 1 lär vi oss att bokslutet är som ett "betyg" på hur företaget har skött sig under året. Här sammanfattas all löpande bokföring till en begriplig helhet.
+            </p>
+            <div class="flex gap-4">
+                <a href="#processen" class="bg-blue-600 hover:bg-blue-500 px-6 py-3 rounded-xl font-semibold transition">Börja lära dig</a>
+                <a href="#rapporter" class="bg-slate-700 hover:bg-slate-600 px-6 py-3 rounded-xl font-semibold transition">Se rapporterna</a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Core Concepts -->
+    <section class="max-w-6xl mx-auto py-16 px-6">
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                <div class="w-12 h-12 bg-orange-100 text-orange-600 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-book-open text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Bokföringslagen</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">Alla företag i Sverige måste enligt lag avsluta sin bokföring med ett bokslut. Det är ordning och reda som gäller!</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-search-dollar text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Avstämning</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">Vi kontrollerar att det som står i bokföringen faktiskt stämmer med verkligheten, t.ex. pengarna på banken.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                <div class="w-12 h-12 bg-green-100 text-green-600 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-chart-line text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Analys</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">Gick vi med vinst eller förlust? Har vi råd att köpa nya maskiner nästa år? Bokslutet ger svaren.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- The Process -->
+    <section id="processen" class="bg-slate-900 text-white py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Bokslutsprocessen (Steg för steg)</h2>
+            
+            <div class="space-y-6">
+                <div class="step-card bg-slate-800 p-6 rounded-xl flex items-start gap-6">
+                    <span class="text-3xl font-bold text-slate-700">01</span>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Avsluta den löpande bokföringen</h4>
+                        <p class="text-slate-400 text-sm">Se till att alla fakturor och kvitton för året är bokförda på rätt konton.</p>
+                    </div>
+                </div>
+
+
+                <div class="step-card bg-slate-800 p-6 rounded-xl flex items-start gap-6">
+                    <span class="text-3xl font-bold text-slate-700">02</span>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Inventering & Värdering</h4>
+                        <p class="text-slate-400 text-sm">Räkna vad som finns i lagret. Skriv ner värdet på saker som blivit gamla (avskrivningar).</p>
+                    </div>
+                </div>
+
+
+                <div class="step-card bg-slate-800 p-6 rounded-xl flex items-start gap-6">
+                    <span class="text-3xl font-bold text-slate-700">03</span>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Periodisering</h4>
+                        <p class="text-slate-400 text-sm">Flytta kostnader och intäkter till rätt år. Har vi betalat hyra i förskott för nästa år? Justera!</p>
+                    </div>
+                </div>
+
+
+                <div class="step-card bg-slate-800 p-6 rounded-xl flex items-start gap-6">
+                    <span class="text-3xl font-bold text-slate-700">04</span>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Fastställ resultat</h4>
+                        <p class="text-slate-400 text-sm">Summera alla intäkter och kostnader. Skillnaden blir årets vinst eller förlust.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Reports Explanation -->
+    <section id="rapporter" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4">De två viktigaste rapporterna</h2>
+            <p class="text-slate-600">I bokslutet skapar vi två grundläggande dokument.</p>
+        </div>
+
+
+        <div class="grid md:grid-cols-2 gap-10">
+            <!-- Resultaträkning -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-xl font-bold">Resultaträkning</h3>
+                    <span class="bg-green-100 text-green-700 text-xs font-bold px-2 py-1 rounded">Intäkter - Kostnader</span>
+                </div>
+                <div class="space-y-3 font-mono text-sm bg-slate-50 p-4 rounded-lg">
+                    <div class="flex justify-between border-b pb-2"><span>Försäljning</span> <span class="text-blue-600">500 000</span></div>
+                    <div class="flex justify-between border-b pb-2"><span>Varukostnad</span> <span class="text-red-500">-200 000</span></div>
+                    <div class="flex justify-between border-b pb-2"><span>Lokalkostnad</span> <span class="text-red-500">-50 000</span></div>
+                    <div class="flex justify-between font-bold text-lg pt-2"><span>Vinst:</span> <span>250 000</span></div>
+                </div>
+                <p class="mt-6 text-slate-600 text-sm">Visar hur verksamheten har gått under en viss period (oftast ett år).</p>
+            </div>
+
+
+            <!-- Balansräkning -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-xl font-bold">Balansräkning</h3>
+                    <span class="bg-blue-100 text-blue-700 text-xs font-bold px-2 py-1 rounded">Tillgångar = Skulder</span>
+                </div>
+                <div class="space-y-3 font-mono text-sm bg-slate-50 p-4 rounded-lg">
+                    <div class="flex justify-between border-b pb-2"><span>Bank & Kassa</span> <span class="text-blue-600">300 000</span></div>
+                    <div class="flex justify-between border-b pb-2"><span>Eget Kapital</span> <span class="text-slate-600">200 000</span></div>
+                    <div class="flex justify-between border-b pb-2"><span>Banklån</span> <span class="text-red-500">100 000</span></div>
+                    <div class="flex justify-between font-bold text-lg pt-2"><span>Summa:</span> <span>300 000</span></div>
+                </div>
+                <p class="mt-6 text-slate-600 text-sm">Visar företagets ekonomiska ställning vid en viss tidpunkt (oftast 31 dec).</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Student Checklist -->
+    <section id="ovning" class="bg-blue-50 py-20 px-6">
+        <div class="max-w-3xl mx-auto bg-white p-10 rounded-3xl shadow-xl">
+            <h2 class="text-2xl font-bold mb-2">Plugg-Checklista</h2>
+            <p class="text-slate-500 mb-8 italic">Kan du bocka av dessa inför provet i Företagsekonomi?</p>
+            
+            <div id="student-checklist" class="space-y-4">
+                <div class="flex items-center gap-4 p-4 rounded-xl border border-slate-100 hover:border-blue-300 transition cursor-pointer" onclick="toggleTask(this)">
+                    <div class="w-6 h-6 rounded-full border-2 border-slate-300 flex items-center justify-center check-icon">
+                        <i class="fas fa-check text-xs text-white"></i>
+                    </div>
+                    <span class="flex-grow">Jag kan förklara skillnaden mellan bokföring och bokslut.</span>
+                </div>
+                <div class="flex items-center gap-4 p-4 rounded-xl border border-slate-100 hover:border-blue-300 transition cursor-pointer" onclick="toggleTask(this)">
+                    <div class="w-6 h-6 rounded-full border-2 border-slate-300 flex items-center justify-center check-icon">
+                        <i class="fas fa-check text-xs text-white"></i>
+                    </div>
+                    <span class="flex-grow">Jag vet vad en avskrivning är och hur den beräknas.</span>
+                </div>
+                <div class="flex items-center gap-4 p-4 rounded-xl border border-slate-100 hover:border-blue-300 transition cursor-pointer" onclick="toggleTask(this)">
+                    <div class="w-6 h-6 rounded-full border-2 border-slate-300 flex items-center justify-center check-icon">
+                        <i class="fas fa-check text-xs text-white"></i>
+                    </div>
+                    <span class="flex-grow">Jag kan ställa upp en enkel resultaträkning.</span>
+                </div>
+                <div class="flex items-center gap-4 p-4 rounded-xl border border-slate-100 hover:border-blue-300 transition cursor-pointer" onclick="toggleTask(this)">
+                    <div class="w-6 h-6 rounded-full border-2 border-slate-300 flex items-center justify-center check-icon">
+                        <i class="fas fa-check text-xs text-white"></i>
+                    </div>
+                    <span class="flex-grow">Jag förstår att Tillgångar = Eget kapital + Skulder.</span>
+                </div>
+            </div>
+            
+            <div class="mt-10 p-4 bg-slate-900 rounded-2xl text-white text-center">
+                <p id="feedback-msg" class="text-sm font-medium">Börja plugga! Bocka av målen ovan.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-slate-200 bg-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-2">
+                <div class="bg-slate-900 text-white p-1 rounded">
+                    <i class="fas fa-graduation-cap text-xs"></i>
+                </div>
+                <span class="font-bold">EkonomiEttan</span>
+            </div>
+            <p class="text-xs text-slate-400 italic">Baserat på kursmål för Företagsekonomi 1 (Skolverket).</p>
+        </div>
+    </footer>
+
+
+    <script>
+        function toggleTask(element) {
+            const iconCircle = element.querySelector('.check-icon');
+            const text = element.querySelector('span');
+            
+            element.classList.toggle('bg-blue-50');
+            element.classList.toggle('border-blue-200');
+            iconCircle.classList.toggle('bg-blue-600');
+            iconCircle.classList.toggle('border-blue-600');
+            text.classList.toggle('completed-text');
+            
+            updateFeedback();
+        }
+
+
+        function updateFeedback() {
+            const total = document.querySelectorAll('#student-checklist > div').length;
+            const completed = document.querySelectorAll('.completed-text').length;
+            const msg = document.getElementById('feedback-msg');
+            
+            if (completed === 0) {
+                msg.innerText = "Börja plugga! Bocka av målen ovan.";
+                msg.className = "text-sm font-medium text-white";
+            } else if (completed < total) {
+                msg.innerText = `Bra jobbat! Du har koll på ${completed} av ${total} områden.`;
+                msg.className = "text-sm font-medium text-blue-300";
+            } else {
+                msg.innerText = "Kungligt! Du är redo för provet! 🚀";
+                msg.className = "text-sm font-bold text-green-400";
+            }
+        }
+    </script>
+</body>
+</html>
